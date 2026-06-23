@@ -1,0 +1,17 @@
+package in.co.firstclub.membership_service.exception;
+
+import org.springframework.http.HttpStatus;
+
+public class MembershipException extends RuntimeException {
+
+    private final HttpStatus status;
+
+    public MembershipException(String message, HttpStatus status) {
+        super(message);
+        this.status = status;
+    }
+
+    public HttpStatus getStatus() {
+        return status;
+    }
+}
