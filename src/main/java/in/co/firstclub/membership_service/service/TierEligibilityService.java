@@ -59,7 +59,7 @@ public class TierEligibilityService {
         });
     }
 
-    private Map<in.co.firstclub.membership_service.enums.CriteriaType, TierEvaluationStrategy> getStrategyMap() {
+    private Map<CriteriaType, TierEvaluationStrategy> getStrategyMap() {
         if (strategyMap == null) {
             strategyMap = strategies.stream()
                 .collect(Collectors.toMap(TierEvaluationStrategy::supportedType, Function.identity()));
